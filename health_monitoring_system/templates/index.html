@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Real-Time Health Monitoring System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1> 🏥 Real-Time Health Monitoring System</h1>
+
+    <label> 👤 Patient Name</label>
+    <input type="text" id="name" placeholder="Enter Patient Name">
+
+    <label> 🧡 Heart Rate (bpm)</label>
+    <input type="number" id="heart" placeholder="Enter Heart Rate">
+
+    <label> 🌡Temperature (°C)</label>
+    <input type="number" id="temp" placeholder="Enter Temperature">
+
+    <label> 🩸 SpO₂ (%)</label>
+    <input type="number" id="spo2" placeholder="Enter SpO₂">
+
+    <button type="button" onclick="checkHealth()"> 🔍 Check Health</button>
+
+    <h2 id="result"></h2>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
